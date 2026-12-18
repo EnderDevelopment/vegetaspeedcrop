@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "quickcrops",
+  "version": "1.0.0",
+  "name": "Quick Crops",
+  "description": "Grows crops very, very quickly. Crops near players grow several stages every few seconds.",
+  "authors": [
+    "EnderDevelopment"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.quickcrops.QuickCrops"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-lifecycle-events-v1": "*",
+    "fabric-command-api-v2": "*",
+    "minecraft": "~26.3"
+  }
+}
